@@ -58,7 +58,6 @@ public class Reservation {
             else {
                 System.out.println("Invalid room type");
             }
-
         }
         return this.price;
     }
